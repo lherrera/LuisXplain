@@ -1,0 +1,5 @@
+{
+  "name": "LuisXplain",
+  "description": "A search engine interface that not only searches the web using Gemini Grounding but also uses AI to explain specifically why each result is relevant to your query.",
+  "requestFramePermissions": []
+}
